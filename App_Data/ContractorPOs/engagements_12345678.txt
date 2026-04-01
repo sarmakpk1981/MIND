@@ -1,0 +1,2 @@
+Row 1: Category=Unskilled, Designation=45, Qty=10, Mandays=12, Total=120
+Row 2: Category=Semi Skilled, Designation=1, Qty=1, Mandays=12, Total=12

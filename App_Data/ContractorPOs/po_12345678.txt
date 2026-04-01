@@ -1,0 +1,14 @@
+PO No: 12345678
+ContractorId: 10000001
+ContractorName: ABC Engineering
+PODate: 2026-03-24
+ScopeWork: 787
+SubContractor: No
+NoOfSub: 
+POStart: 2026-03-02
+POEnd: 2026-03-26
+POType: Manpower supply
+ManpowerType: Mandays
+FilePath: ~/Uploads/4d666478e1f6457bb67ae5e5ec39b4b0_Rev PR TV43.pdf
+Status: Saved
+SavedAt: 2026-03-23T18:39:54.0519110Z

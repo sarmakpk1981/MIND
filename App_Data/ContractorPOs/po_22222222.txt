@@ -1,0 +1,14 @@
+PO No: 22222222
+ContractorId: 10000001
+ContractorName: ABC Engineering
+PODate: 2026-03-03
+ScopeWork: eqe
+SubContractor: No
+NoOfSub: 
+POStart: 2026-03-17
+POEnd: 2026-03-17
+POType: Manpower supply
+ManpowerType: Mandays
+FilePath: ~/Uploads/4d7ec408a5bc4c7bb1f4b63d37586635_CA FLM TVs 43Inch.pdf
+Status: Saved
+SavedAt: 2026-03-23T18:41:39.1885271Z
